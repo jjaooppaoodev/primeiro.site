@@ -1,8 +1,8 @@
-# 🌐 Primeiro Site
+# 🌐 Website Tests
 
 🇬🇧 [English](#-english) | 🇵🇹 [Português](#-português)
 
-🔗 **Website:** https://jjaooppaoodev.github.io/primeiro.site/
+🔗 **Website:** https://jjaooppaoodev.github.io/websites-tests/
 
 ---
 
@@ -10,25 +10,27 @@
 
 My first website, built while I learn to program.
 
+🔗 **English version:** https://jjaooppaoodev.github.io/websites-tests/en/index.html
+
 ### 📄 Pages
-- **Home** ([`index.html`](index.html)): welcome page with a link to the second page
-- **Page 2** ([`index2.html`](index2.html)): test page with a link to my GitHub
+- **Language choice** ([`index.html`](index.html)): choose between English and Portuguese
+- **Home** ([`en/index.html`](en/index.html)): welcome page with a link to the second page
+- **Page 2** ([`en/index2.html`](en/index2.html)): test page with a link to my GitHub
 
 ### 🛠️ Built with
 - HTML
 
-
 ### 📚 What I learned
 - Creating pages with HTML
-
 - Linking pages together
+- Organizing a website in folders
 - Publishing a website with GitHub Pages
 
 ### 🚀 Next steps
 - [ ] Add more pages
 - [ ] Improve the design
-- [ ] Learn JavaScript
 - [ ] Learn CSS
+- [ ] Learn JavaScript
 
 ---
 
@@ -36,9 +38,12 @@ My first website, built while I learn to program.
 
 O meu primeiro site, feito enquanto aprendo a programar.
 
+🔗 **Versão em português:** https://jjaooppaoodev.github.io/websites-tests/pt/index.html
+
 ### 📄 Páginas
-- **Página inicial** ([`index.html`](index.html)): link para a pagina inicial do projeto
-- **Página 2** ([`index2.html`](index2.html)): página de teste com link para o meu GitHub
+- **Escolha da língua** ([`index.html`](index.html)): escolher entre inglês e português
+- **Página inicial** ([`pt/index.html`](pt/index.html)): boas-vindas e link para a segunda página
+- **Página 2** ([`pt/index2.html`](pt/index2.html)): página de teste com link para o meu GitHub
 
 ### 🛠️ Feito com
 - HTML
@@ -46,10 +51,11 @@ O meu primeiro site, feito enquanto aprendo a programar.
 ### 📚 O que aprendi
 - Criar páginas com HTML
 - Fazer links entre páginas
+- Organizar um site em pastas
 - Publicar um site com o GitHub Pages
 
 ### 🚀 Próximos passos
 - [ ] Adicionar mais páginas
 - [ ] Melhorar o design
-- [ ] Aprender JavaScript
 - [ ] Aprender CSS
+- [ ] Aprender JavaScript
