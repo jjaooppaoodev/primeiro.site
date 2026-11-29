@@ -11,8 +11,8 @@
 My first website, built while I learn to program.
 
 ### 📄 Pages
-- **Home** (`index.html`): welcome page with a link to the second page
-- **Page 2** (`index2.html`): test page with a link to my GitHub
+- **Home** ([`index.html`](index.html)): welcome page with a link to the second page
+- **Page 2** ([`index2.html`](index2.html)): test page with a link to my GitHub
 
 ### 🛠️ Built with
 - HTML
@@ -20,6 +20,7 @@ My first website, built while I learn to program.
 
 ### 📚 What I learned
 - Creating pages with HTML
+
 - Linking pages together
 - Publishing a website with GitHub Pages
 
@@ -28,6 +29,7 @@ My first website, built while I learn to program.
 - [ ] Improve the design
 - [ ] Learn JavaScript
 - [ ] Learn CSS
+
 ---
 
 ## 🇵🇹 Português
@@ -35,14 +37,15 @@ My first website, built while I learn to program.
 O meu primeiro site, feito enquanto aprendo a programar.
 
 ### 📄 Páginas
-- **Página inicial** (`index.html`): boas-vindas e link para a segunda página
-- **Página 2** (`index2.html`): página de teste com link para o meu GitHub
+- **Página inicial** ([`index.html`](index.html)): link para a pagina inicial do projeto
+- **Página 2** ([`index2.html`](index2.html)): página de teste com link para o meu GitHub
 
 ### 🛠️ Feito com
 - HTML
 
 ### 📚 O que aprendi
 - Criar páginas com HTML
+
 - Fazer links entre páginas
 - Publicar um site com o GitHub Pages
 
