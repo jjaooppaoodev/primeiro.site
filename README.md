@@ -45,7 +45,6 @@ O meu primeiro site, feito enquanto aprendo a programar.
 
 ### 📚 O que aprendi
 - Criar páginas com HTML
-
 - Fazer links entre páginas
 - Publicar um site com o GitHub Pages
 
