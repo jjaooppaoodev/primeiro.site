@@ -1,6 +1,6 @@
 # 🌐 Website Tests
 
-🇬🇧 [English](#-english) | 🇵🇹 [Português](#-português)
+ᴇɴ [English](#-english) | 🇵🇹 [Português](#-português)
 
 🔗 **Website:** https://jjaooppaoodev.github.io/websites-tests/
 
