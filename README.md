@@ -19,6 +19,7 @@ My first website, built while I learn to program.
 
 ### 🛠️ Built with
 - HTML
+- CSS
 
 ### 📚 What I learned
 - Creating pages with HTML
@@ -29,7 +30,7 @@ My first website, built while I learn to program.
 ### 🚀 Next steps
 - [ ] Add more pages
 - [ ] Improve the design
-- [ ] Learn CSS
+- [ ] Learn more CSS
 - [ ] Learn JavaScript
 
 ---
@@ -47,6 +48,7 @@ O meu primeiro site, feito enquanto aprendo a programar.
 
 ### 🛠️ Feito com
 - HTML
+- CSS
 
 ### 📚 O que aprendi
 - Criar páginas com HTML
@@ -57,5 +59,5 @@ O meu primeiro site, feito enquanto aprendo a programar.
 ### 🚀 Próximos passos
 - [ ] Adicionar mais páginas
 - [ ] Melhorar o design
-- [ ] Aprender CSS
+- [ ] Aprender mais CSS
 - [ ] Aprender JavaScript
