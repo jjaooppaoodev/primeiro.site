@@ -6,7 +6,7 @@
 
 ---
 
-## 🇬🇧 English
+## ᴇɴ English
 
 My first website, built while I learn to program.
 
